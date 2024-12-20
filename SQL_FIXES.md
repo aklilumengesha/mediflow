@@ -1,4 +1,4 @@
-# DreyCare SQL Scripts - All Fixed Issues
+# MediFlow SQL Scripts - All Fixed Issues
 
 All SQL scripts have been updated to fix syntax errors. Run them in this exact order:
 

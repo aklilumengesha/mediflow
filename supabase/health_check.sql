@@ -87,7 +87,7 @@ SELECT id, name, public
 FROM storage.buckets
 ORDER BY id;
 
--- Should show 5 buckets for DreyCare
+-- Should show 5 buckets for MediFlow
 
 -- ============================================
 

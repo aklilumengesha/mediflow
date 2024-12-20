@@ -1,4 +1,4 @@
--- Row Level Security (RLS) Policies for DreyCare
+-- Row Level Security (RLS) Policies for MediFlow
 -- Run this AFTER the main setup.sql
 
 -- Enable RLS on all tables

@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "DreyCare - Hospital Management System",
+  title: "MediFlow - Hospital Management System",
   description: "Comprehensive hospital management and patient care system",
 };
 

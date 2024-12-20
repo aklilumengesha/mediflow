@@ -1,6 +1,6 @@
-# DreyCare Setup - Quick & Simple Guide
+# MediFlow Setup - Quick & Simple Guide
 
-Follow these steps to set up DreyCare Hospital Management System.
+Follow these steps to set up MediFlow Hospital Management System.
 
 ## Pre-Setup Checklist
 
@@ -11,7 +11,7 @@ Follow these steps to set up DreyCare Hospital Management System.
 ## Step 1: Install Dependencies
 
 ```bash
-cd "dreycare open code/dreycare"
+cd "MediFlow open code/MediFlow"
 npm install --legacy-peer-deps
 ```
 
@@ -116,13 +116,13 @@ Create these users (password for all: `Hospital@123`):
 
 | Role | Email |
 |------|--------|
-| Admin | admin@dreycare.com |
-| Doctor 1 | doctor1@dreycare.com |
-| Doctor 2 | doctor2@dreycare.com |
-| Pharmacy | pharmacy@dreycare.com |
-| Lab Technician | lab@dreycare.com |
-| Front Desk | frontdesk@dreycare.com |
-| Accounts | accounts@dreycare.com |
+| Admin | admin@MediFlow.com |
+| Doctor 1 | doctor1@MediFlow.com |
+| Doctor 2 | doctor2@MediFlow.com |
+| Pharmacy | pharmacy@MediFlow.com |
+| Lab Technician | lab@MediFlow.com |
+| Front Desk | frontdesk@MediFlow.com |
+| Accounts | accounts@MediFlow.com |
 
 **For each user:**
 1. Enter email and password
@@ -161,7 +161,7 @@ Run health check to verify everything is set up:
 ### 6.1 Test Admin Login
 
 1. Open http://localhost:3000
-2. Email: `admin@dreycare.com`
+2. Email: `admin@MediFlow.com`
 3. Password: `Hospital@123`
 4. Click **"Sign In"**
 
@@ -176,7 +176,7 @@ Run health check to verify everything is set up:
 
 **Test 1: Front Desk**
 1. Logout
-2. Login as: `frontdesk@dreycare.com`
+2. Login as: `frontdesk@MediFlow.com`
 3. Click **"New Patient"**
 4. Fill in patient details
 5. Create visit with vitals
@@ -185,7 +185,7 @@ Run health check to verify everything is set up:
 
 **Test 2: Doctor**
 1. Logout
-2. Login as: `doctor1@dreycare.com`
+2. Login as: `doctor1@MediFlow.com`
 3. See pending patient
 4. Enter diagnosis
 5. Prescribe medications
@@ -193,7 +193,7 @@ Run health check to verify everything is set up:
 
 **Test 3: Pharmacy**
 1. Logout
-2. Login as: `pharmacy@dreycare.com`
+2. Login as: `pharmacy@MediFlow.com`
 3. View pending prescriptions
 4. Dispense drugs
 5. Check stock reduced
@@ -201,7 +201,7 @@ Run health check to verify everything is set up:
 
 **Test 4: Accounts**
 1. Logout
-2. Login as: `accounts@dreycare.com`
+2. Login as: `accounts@MediFlow.com`
 3. View bill
 4. Process payment
 5. Print receipt
@@ -296,13 +296,13 @@ TRUNCATE public.patients CASCADE;
 ## Quick Reference
 
 ### All Users (Password: Hospital@123)
-- admin@dreycare.com
-- doctor1@dreycare.com
-- doctor2@dreycare.com
-- pharmacy@dreycare.com
-- lab@dreycare.com
-- frontdesk@dreycare.com
-- accounts@dreycare.com
+- admin@MediFlow.com
+- doctor1@MediFlow.com
+- doctor2@MediFlow.com
+- pharmacy@MediFlow.com
+- lab@MediFlow.com
+- frontdesk@MediFlow.com
+- accounts@MediFlow.com
 
 ### SQL Scripts (Run in order)
 1. setup.sql
@@ -317,11 +317,11 @@ TRUNCATE public.patients CASCADE;
 
 ## Success! 🎉
 
-If you've completed all steps and tested the workflow, DreyCare is ready to use!
+If you've completed all steps and tested the workflow, MediFlow is ready to use!
 
 For questions or issues, check:
 - Browser console for JavaScript errors
 - Supabase logs for database errors
 - Health check SQL for setup issues
 
-Good luck with DreyCare! 🏥
+Good luck with MediFlow! 🏥

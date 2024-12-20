@@ -102,7 +102,7 @@ export default function AccountsDashboard() {
   const handlePrintReceipt = () => {
     const { items, total } = calculateTotal()
     const receiptContent = `
-DREYCARE HOSPITAL
+MediFlow HOSPITAL
 Receipt #${selectedVisit?.id}
 Date: ${format(new Date(), 'PPp')}
 
@@ -115,7 +115,7 @@ ${items.map(item => `${item.name} x${item.quantity} - ₦${item.total_price.toFi
 ----------------------------
 TOTAL: ₦${total.toFixed(2)}
 
-Thank you for choosing DreyCare Hospital!
+Thank you for choosing MediFlow Hospital!
     `
 
     const printWindow = window.open('', '_blank')

@@ -1,4 +1,4 @@
-# Storage Setup Instructions for DreyCare
+# Storage Setup Instructions for MediFlow
 
 If the SQL script for storage buckets fails, follow these manual instructions:
 
@@ -74,7 +74,7 @@ WITH CHECK (true);
 
 ## Option 3: Skip Storage for Now
 
-**Storage buckets are optional** for the initial version of DreyCare. The application will work without storage buckets for:
+**Storage buckets are optional** for the initial version of MediFlow. The application will work without storage buckets for:
 - ✅ User authentication
 - ✅ Patient registration and visits
 - ✅ Doctor consultations

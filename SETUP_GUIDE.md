@@ -1,13 +1,13 @@
-# DreyCare Setup Guide
+# MediFlow Setup Guide
 
-This guide will help you set up the DreyCare Hospital Management System with your Supabase account.
+This guide will help you set up the MediFlow Hospital Management System with your Supabase account.
 
 ## Step-by-Step Setup
 
 ### Step 1: Install Dependencies
 
 ```bash
-cd "dreycare open code/dreycare"
+cd "MediFlow open code/MediFlow"
 npm install --legacy-peer-deps
 ```
 
@@ -102,13 +102,13 @@ Create these users (same password for all):
 
 | Email | Role | Password |
 |-------|------|----------|
-| admin@dreycare.com | Administrator | Hospital@123 |
-| doctor1@dreycare.com | Doctor | Hospital@123 |
-| doctor2@dreycare.com | Doctor | Hospital@123 |
-| pharmacy@dreycare.com | Pharmacist | Hospital@123 |
-| lab@dreycare.com | Lab Technician | Hospital@123 |
-| frontdesk@dreycare.com | Front Desk | Hospital@123 |
-| accounts@dreycare.com | Accounts | Hospital@123 |
+| admin@MediFlow.com | Administrator | Hospital@123 |
+| doctor1@MediFlow.com | Doctor | Hospital@123 |
+| doctor2@MediFlow.com | Doctor | Hospital@123 |
+| pharmacy@MediFlow.com | Pharmacist | Hospital@123 |
+| lab@MediFlow.com | Lab Technician | Hospital@123 |
+| frontdesk@MediFlow.com | Front Desk | Hospital@123 |
+| accounts@MediFlow.com | Accounts | Hospital@123 |
 
 **Important**: Check **Auto Confirm User** for each user to skip email verification.
 
@@ -134,7 +134,7 @@ WHERE EXISTS (SELECT 1 FROM auth.users WHERE email = u.email);
 #### 5.1 Login as Admin
 
 1. Open http://localhost:3000
-2. Enter: admin@dreycare.com
+2. Enter: admin@MediFlow.com
 3. Password: Hospital@123
 4. Click Sign In
 
@@ -143,33 +143,33 @@ You should see the Admin Dashboard with statistics and stock information.
 #### 5.2 Test Full Workflow
 
 **Front Desk Workflow:**
-1. Logout and login as frontdesk@dreycare.com
+1. Logout and login as frontdesk@MediFlow.com
 2. Register a new patient
 3. Create a visit with vitals
 4. Assign to a doctor
 5. Send to doctor
 
 **Doctor Workflow:**
-1. Logout and login as doctor1@dreycare.com
+1. Logout and login as doctor1@MediFlow.com
 2. See the pending patient
 3. Enter diagnosis
 4. Prescribe medications
 5. Send to lab or pharmacy
 
 **Pharmacy Workflow:**
-1. Logout and login as pharmacy@dreycare.com
+1. Logout and login as pharmacy@MediFlow.com
 2. View pending prescriptions
 3. Dispense medications (stock should reduce)
 4. View inventory and add new drugs
 
 **Lab Workflow:**
-1. Logout and login as lab@dreycare.com
+1. Logout and login as lab@MediFlow.com
 2. View lab requests
 3. Enter test results
 4. Send back to doctor
 
 **Accounts Workflow:**
-1. Logout and login as accounts@dreycare.com
+1. Logout and login as accounts@MediFlow.com
 2. View pending bills
 3. Process payment
 4. Print receipt
@@ -269,4 +269,4 @@ If you encounter issues:
 4. Ensure users are properly linked between auth and public tables
 5. Check that RLS policies are working correctly
 
-Happy using DreyCare! 🏥
+Happy using MediFlow! 🏥

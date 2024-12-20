@@ -1,4 +1,4 @@
--- Storage Bucket Creation Script for DreyCare
+-- Storage Bucket Creation Script for MediFlow
 -- Run this in the Supabase SQL Editor
 --
 -- ALTERNATIVE: Create buckets manually in the dashboard:

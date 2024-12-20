@@ -1,6 +1,6 @@
-# DreyCare - Hospital Management System
+# MediFlow - Hospital Management System
 
-A comprehensive web-based hospital management system built with Next.js, TypeScript, and Supabase. DreyCare handles patient information, doctor prescriptions, pharmacy management, and drug inventory with role-based access control.
+A comprehensive web-based hospital management system built with Next.js, TypeScript, and Supabase. MediFlow handles patient information, doctor prescriptions, pharmacy management, and drug inventory with role-based access control.
 
 ## Features
 
@@ -35,7 +35,7 @@ A comprehensive web-based hospital management system built with Next.js, TypeScr
 ## Project Structure
 
 ```
-dreycare/
+MediFlow/
 ├── src/
 │   ├── app/
 │   │   ├── dashboard/
@@ -75,7 +75,7 @@ dreycare/
 ### Installation
 
 ```bash
-cd dreycare
+cd MediFlow
 npm install --legacy-peer-deps
 ```
 
@@ -95,12 +95,12 @@ Go to **Authentication** → **Users** in Supabase dashboard and create:
 
 | Role | Email | Password |
 |------|-------|----------|
-| Admin | admin@dreycare.com | Hospital@123 |
-| Doctor | doctor1@dreycare.com | Hospital@123 |
-| Pharmacy | pharmacy@dreycare.com | Hospital@123 |
-| Lab | lab@dreycare.com | Hospital@123 |
-| Front Desk | frontdesk@dreycare.com | Hospital@123 |
-| Accounts | accounts@dreycare.com | Hospital@123 |
+| Admin | admin@MediFlow.com | Hospital@123 |
+| Doctor | doctor1@MediFlow.com | Hospital@123 |
+| Pharmacy | pharmacy@MediFlow.com | Hospital@123 |
+| Lab | lab@MediFlow.com | Hospital@123 |
+| Front Desk | frontdesk@MediFlow.com | Hospital@123 |
+| Accounts | accounts@MediFlow.com | Hospital@123 |
 
 Then run this in SQL Editor to link auth users:
 ```sql

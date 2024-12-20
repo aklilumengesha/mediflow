@@ -1,4 +1,4 @@
--- DreyCare Hospital Management System - Supabase Database Setup
+-- MediFlow Hospital Management System - Supabase Database Setup
 -- Run this script in the Supabase SQL Editor
 
 -- Enable UUID extension
@@ -236,13 +236,13 @@ $$ language 'plpgsql';
 -- These are sample credentials - change these in production!
 -- Password for all: Hospital@123 (hashed example)
 INSERT INTO public.users (email, password_hash, role, name) VALUES
-('admin@dreycare.com', '$2b$10$ hashed_password_here_replace_with_real_hash', 'admin', 'Admin User'),
-('doctor1@dreycare.com', '$2b$10$ hashed_password_here_replace_with_real_hash', 'doctor', 'Dr. Sarah Johnson'),
-('doctor2@dreycare.com', '$2b$10$ hashed_password_here_replace_with_real_hash', 'doctor', 'Dr. Michael Chen'),
-('pharmacy@dreycare.com', '$2b$10$ hashed_password_here_replace_with_real_hash', 'pharmacy', 'Pharmacist Jane Doe'),
-('lab@dreycare.com', '$2b$10$ hashed_password_here_replace_with_real_hash', 'lab', 'Lab Technician Bob Smith'),
-('frontdesk@dreycare.com', '$2b$10$ hashed_password_here_replace_with_real_hash', 'frontdesk', 'Front Desk Mary Wilson'),
-('accounts@dreycare.com', '$2b$10$ hashed_password_here_replace_with_real_hash', 'accounts', 'Accounts John Brown')
+('admin@MediFlow.com', '$2b$10$ hashed_password_here_replace_with_real_hash', 'admin', 'Admin User'),
+('doctor1@MediFlow.com', '$2b$10$ hashed_password_here_replace_with_real_hash', 'doctor', 'Dr. Sarah Johnson'),
+('doctor2@MediFlow.com', '$2b$10$ hashed_password_here_replace_with_real_hash', 'doctor', 'Dr. Michael Chen'),
+('pharmacy@MediFlow.com', '$2b$10$ hashed_password_here_replace_with_real_hash', 'pharmacy', 'Pharmacist Jane Doe'),
+('lab@MediFlow.com', '$2b$10$ hashed_password_here_replace_with_real_hash', 'lab', 'Lab Technician Bob Smith'),
+('frontdesk@MediFlow.com', '$2b$10$ hashed_password_here_replace_with_real_hash', 'frontdesk', 'Front Desk Mary Wilson'),
+('accounts@MediFlow.com', '$2b$10$ hashed_password_here_replace_with_real_hash', 'accounts', 'Accounts John Brown')
 ON CONFLICT (email) DO NOTHING;
 
 -- ============================================
